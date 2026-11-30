@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Bala Ganesh S| **Reg. No.:** |26010216|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |30/11/2026| **Batch / Section:** |26ODJ108|
 
 ---
 
